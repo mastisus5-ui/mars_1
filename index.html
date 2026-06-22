@@ -1886,11 +1886,10 @@
         ];
         const certsContainer = document.getElementById('certsContainer');
 
-  
-            const placeholderImages = {
-                  'udacity-cert.jpg': 'images/udacity-cert.jpg',
-                  'moneymitra-cert.jpg': 'images/moneymitra-cert.png',  // ← PNG
-                  'harvard-cs50.jpg': 'images/harvard-cs50.jpg'
+        const placeholderImages = {
+            'udacity-cert.jpg': 'https://via.placeholder.com/400x280/0a0c10/3ad16f?text=Udacity+Certificate',
+            'moneymitra-cert.jpg': 'https://via.placeholder.com/400x280/0a0c10/3ad16f?text=Money+Mitra+Certificate',
+            'harvard-cs50.jpg': 'https://via.placeholder.com/400x280/0a0c10/3ad16f?text=HarvardX+CS50+Cybersecurity'
         };
 
         certData.forEach(cert => {
@@ -2082,16 +2081,9 @@
         };
         // Security-themed screenshots (placeholders – replace with your own images)
         const securityShots = [
-    'burp-suite.jpg',     // ← NEW: Your Burp Suite screenshot
-    'ctf-solved.jpg',     // ← NEW: Your CTF solved screenshot
-    'nmap-scan.jpg', 
-    'sqlmap-run.jpg', 
-    'wireshark.jpg',
-    'hydra-attack.jpg', 
-    'metasploit.jpg', 
-    'john-ripper.jpg', 
-    'ghidra-debug.jpg'
-];
+            'nmap-scan.jpg', 'sqlmap-run.jpg', 'burp-suite.jpg', 'wireshark.jpg',
+            'hydra-attack.jpg', 'metasploit.jpg', 'john-ripper.jpg', 'ghidra-debug.jpg'
+        ];
 
         let allMockups = [];
 
